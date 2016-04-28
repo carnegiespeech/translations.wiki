@@ -21,7 +21,7 @@ As mentioned earlier, the translations for NativeAccent have to do with the cour
 ###Getting right to add translations
 Carnegie Speech has to create the user that has the right to change the translations, because changing the translations possibly affects all other users. Contact support@carnegiespeech.com for the credentials of a translation capable user.
 ###Accessing translation system
-Once you have the credentials (username and password) for a translation capable user. You simply log in as that user, and go to [the translation page](http://www.nativeaccentchina.cn/admin/tool/customlang/index.php). We will make this page an option for translation users in the future.
+Once you have the credentials (username and password) for a translation capable user. You simply log in as that user, and go to [the translation page](http://nativeaccent3.carnegiespeech.com/admin/tool/customlang/index.php). We will make this page an option for translation users in the future.
 
 ###Entering translations
 
